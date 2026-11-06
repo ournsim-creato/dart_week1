@@ -14,18 +14,17 @@ final_score = assignment * assignmentWeight + midterm * midtermWeight + finalexa
 
 void main() {
   // code here
-  String studentName = "Erlang";
+  String studentName = "Nana";
   double assignmentScore = 85.0;
-  double midtermScore = 75.0;
-  double finalExamScore = 90.0;
-
+  double midtermScore = 78.0;
+  double finalExamScore = 92.0;
   double assignmentWeight = 0.3;
   double midtermWeight = 0.3;
   double finalExamWeight = 0.4;
 
   double finalScore = assignmentScore * assignmentWeight + midtermScore * midtermWeight + finalExamScore * finalExamWeight;
-
   String letterGrade;
+
   if (finalScore >= 90) {
     letterGrade = "A";
   } else if (finalScore >= 80) {
