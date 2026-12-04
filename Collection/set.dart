@@ -43,7 +43,7 @@ void main()
   Set<String> groupA = {"Dara", "Sokha", "Bopha"};
   Set<String> groupB = {"Sokha", "Bopha", "Linda"};
 
-  print(groupA.union(groupB));  // All unique elements from both Sets
+  print(groupA.union(groupB));  // All unique elements from both Sets 
   print(groupA.intersection(groupB)); // Common elements in both Sets
-  print(groupA.difference(groupB)); // Elements in one Set but not another
+  print(groupA.difference(groupB)); // Elements in one Set but not another 
 }

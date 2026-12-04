@@ -21,7 +21,8 @@ void main() {
   Map<String, dynamic> user = {
     "id": 1,
     "name": "John Doe",
-    "email": "johndoe@example.com"
+    "email": "johndoe@example.com",
+    "phone": "012345678"
   };
 
   // Access the value by key
@@ -32,6 +33,9 @@ void main() {
 
   // Add new key-value pair
   user["gender"] = "Male";
+  print(user);
+
+  user["phone"] = "098765432";
   print(user);
 
   // Update 

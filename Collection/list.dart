@@ -22,6 +22,7 @@ void main() {
   print(students[2]);
   print(students[3]);
 
+
   // add() method
   students.add("Nita");
   print(students);
@@ -39,7 +40,7 @@ void main() {
   print(students);
 
   // removeAt()
-  students.removeAt(0);
+  students.removeAt(0); 
   print(students);
 
   // search() 
@@ -53,10 +54,10 @@ void main() {
   print(students.first);
   print(students.last);
 
-  // Loop 
-  for(int i = 0; i < students.length; i++)
-  {
-    print("${i+1} : ${students[i]}");
-  }
+  // Loop for in
+  for (String student in students) {
+  print(student);
+}
+
 }
   

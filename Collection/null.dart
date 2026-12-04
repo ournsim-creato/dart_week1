@@ -9,7 +9,7 @@ void main() {
   // 2. Nullable type (?)
   // Allows a variable to contain null.
   String? name = null;
-  print(name); // null
+  print(name); // null 
 
 
   // 3. If-null operator (??)
